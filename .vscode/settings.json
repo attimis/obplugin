@@ -1,0 +1,48 @@
+{
+    // File header from psi-header: insert with ctrl+alt+H ctrl+alt+H
+    "psi-header.config": {
+        "forceToTop": true,
+        "blankLinesAfter": 1,
+        "company": "Attimis Corporation",
+        "copyrightHolder": "Attimis Corporation",
+    },
+    "psi-header.variables": [
+        ["spdx", "Apache-2.0 OR Apache-2.0 WITH LLVM-exception"],
+    ],
+    "psi-header.lang-config": [
+        {
+            "language": "go",
+            "begin": "",
+            "end": "",
+            "prefix": "// ",
+            "lineLength": 80,
+            "forceToTop": true,
+            "blankLinesAfter": 1,
+        }, {
+            "language": "yaml",
+            "begin": "",
+            "end": "",
+            "prefix": "# ",
+            "lineLength": 80,
+            "forceToTop": true,
+            "blankLinesAfter": 1,
+        }, {
+            "language": "makefile",
+            "begin": "",
+            "end": "",
+            "prefix": "# ",
+            "lineLength": 80,
+            "forceToTop": true,
+            "blankLinesAfter": 1,
+        }
+    ],
+    "psi-header.templates": [
+        {
+            "language": "*",
+            "template": [
+                "Copyright <<year>> <<copyrightholder>>",
+                "SPDX-License-Identifier: <<spdx>>",
+            ]
+        }
+    ],
+}
